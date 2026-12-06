@@ -43,7 +43,6 @@ module.exports = async (config) => {
       require('karma-jasmine'),
       require('karma-chrome-launcher'),
       require('karma-jasmine-html-reporter'),
-      require('karma-babel-preprocessor'),
       require('../../src/karma-json-preprocessor'),
     ],
 
@@ -132,7 +131,6 @@ module.exports = async (config) => {
 
     preprocessors: {
       '**/*.json': ['json'],
-      '**/*.js': ['babel'],
     },
   });
 };
