@@ -41,7 +41,7 @@
     "karma-jasmine": "4.0.2",
     "karma-jasmine-html-reporter": "1.7.0",
     "puppeteer": "26.3.0",
-    "rimraf": "6.1.5"
+    "rimraf": "6.1.6"
   },
   "peerDependencies": {
     "karma": ">=0.9"
